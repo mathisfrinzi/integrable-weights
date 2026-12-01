@@ -1,6 +1,6 @@
 # Générateur jacobien : entraîner des matrices comme jacobiennes d'une fonction
 
-Projet clôturé le 2026-10-24. Résultat négatif, confirmé par la Phase 5.
+Résultat négatif.
 Code : NumPy (`src/`), PyTorch pour le test d'échelle (`scale/`), 11 tests (`tests/`).
 
 ![Un seul g, trois couches](figures/gaussiennes_3d.png)
